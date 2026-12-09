@@ -1,0 +1,6 @@
+{
+  "name": "MORIL — Architectural Ready-to-Wear",
+  "description": "MORIL contemporary fashion house offering tailored outerwear, Egyptian cotton poplin, and fine merino essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
